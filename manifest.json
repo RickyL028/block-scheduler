@@ -1,0 +1,9 @@
+{
+	"id": "block-scheduler",
+	"name": "Block Scheduler",
+	"version": "1.0.0",
+	"minAppVersion": "1.7.2",
+	"description": "A weekly timetable of time blocks you can move freely but must still complete.",
+	"author": "Ricky",
+	"isDesktopOnly": false
+}
